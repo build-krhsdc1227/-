@@ -1,0 +1,6 @@
+{
+  "name": "字幕ラボ",
+  "description": "Gemini（Firebase AI Logic）で動画から自動字幕を生成し、多言語へ自動翻訳・編集できる動画文字起こしアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

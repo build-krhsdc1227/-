@@ -1,0 +1,167 @@
+<resources>
+    <string name="app_name">字幕ラボ</string>
+    <string name="nav_studio">スタジオ</string>
+    <string name="nav_live">ライブ</string>
+    <string name="nav_library">ライブラリ</string>
+    <string name="nav_settings">設定</string>
+
+    <string name="hero_badge">GEMINI + AI翻訳</string>
+    <string name="hero_title">動画から自動で\n字幕と翻訳を生成</string>
+    <string name="hero_subtitle">動画を選ぶだけで音声を抽出し、APIキー不要のGeminiで字幕作成から多言語翻訳・SRT書き出しまで完結します。</string>
+    <string name="action_pick_video">動画を選んで文字起こし</string>
+    <string name="action_retry">再試行</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">削除</string>
+    <string name="action_edit">編集</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_back">戻る</string>
+
+    <string name="section_recent_projects">最近のプロジェクト</string>
+    <string name="empty_projects_title">まだ文字起こしプロジェクトがありません</string>
+    <string name="empty_projects_desc">上のボタンから動画を選択すると、自動で音声を抽出してGeminiで字幕を生成します。</string>
+
+    <string name="label_source_language">元の言語</string>
+    <string name="label_target_language">翻訳先</string>
+    <string name="label_auto_detect">自動検出</string>
+    <string name="label_original_text">原文</string>
+    <string name="label_translated_text">翻訳</string>
+    <string name="label_bilingual">2言語表示</string>
+    <string name="label_start_time">開始</string>
+    <string name="label_end_time">終了</string>
+    <string name="label_model_whisper">Gemini 音声文字起こし (Firebase AI Logic)</string>
+    <string name="label_translation_engine">自動翻訳 (Firebase AI Logic)</string>
+    <string name="label_whisper_status_title">AI エンジン接続状態</string>
+    <string name="label_whisper_key_configured">Firebase AI Logic（APIキー不要）が有効です</string>
+    <string name="label_whisper_key_missing">APIキー設定は不要です</string>
+    <string name="whisper_key_missing_guide">Firebase AI Logicを通じてGeminiへ安全に接続します。</string>
+
+    <string name="action_generate_subtitles">Geminiで自動字幕生成</string>
+    <string name="action_translate_all">一括自動翻訳</string>
+    <string name="action_export_srt">SRT書き出し</string>
+    <string name="action_export_vtt">VTT書き出し</string>
+    <string name="action_share_subtitles">共有</string>
+    <string name="action_save_to_device">ファイル保存</string>
+    <string name="action_add_segment">字幕を追加</string>
+
+    <string name="status_extracting_audio">動画から音声トラックを抽出中…</string>
+    <string name="status_uploading_whisper">Geminiで文字起こし中…</string>
+    <string name="status_translating">AIで字幕を翻訳中…</string>
+    <string name="status_transcribed">字幕生成済み</string>
+    <string name="status_translated">翻訳済み</string>
+    <string name="status_ready">準備完了</string>
+
+    <string name="editor_tab_subtitles">字幕リスト</string>
+    <string name="editor_tab_translate">翻訳設定</string>
+    <string name="editor_tab_export">書き出し</string>
+    <string name="editor_display_mode_original">原文のみ</string>
+    <string name="editor_display_mode_translated">翻訳のみ</string>
+    <string name="editor_display_mode_bilingual">原文 + 翻訳</string>
+    <string name="editor_subtitle_edit_title">字幕を編集</string>
+    <string name="editor_no_subtitles_title">字幕がまだありません</string>
+    <string name="editor_no_subtitles_desc">「Geminiで自動字幕生成」をタップしてタイムスタンプ付き字幕を作成しましょう。</string>
+    <string name="editor_search_placeholder">字幕テキストを検索…</string>
+    <string name="editor_delete_project_title">プロジェクトを削除しますか？</string>
+    <string name="editor_delete_project_desc">保存されている字幕と翻訳データが端末から削除されます。元の動画ファイルは削除されません。</string>
+
+    <string name="settings_defaults_title">デフォルト設定</string>
+    <string name="settings_transcription_only_title">文字起こしのみ（翻訳しない）</string>
+    <string name="settings_transcription_only_desc">日本語や英語など原文だけの文字起こしに特化し、翻訳処理をスキップして高速に表示します。</string>
+    <string name="live_mode_bilingual">文字起こし＋翻訳</string>
+    <string name="live_mode_transcript_only">文字起こしのみ</string>
+    <string name="live_transcript_only_lang_label">文字起こし言語</string>
+    <string name="settings_display_title">字幕オーバーレイ表示</string>
+    <string name="settings_font_size">字幕フォントサイズ</string>
+    <string name="settings_show_bg">字幕背景の暗幕を表示</string>
+    <string name="settings_whisper_prompt_hint">固有名詞などのヒント (任意)</string>
+    <string name="settings_about_title">エンジン情報</string>
+    <string name="settings_about_transcription">文字起こし: Gemini (Firebase AI Logic・APIキー不要)</string>
+    <string name="settings_about_translation">自動翻訳: Gemini (Firebase AI Logic・APIキー不要)</string>
+    <string name="settings_about_privacy">動画ファイルは端末外に送信されず、抽出した音声のみを処理します。</string>
+
+    <string name="export_format_title">書き出し形式</string>
+    <string name="export_content_title">含める言語</string>
+    <string name="export_preview_title">プレビュー</string>
+    <string name="export_saved_toast">字幕ファイルを保存しました</string>
+    <string name="export_copied_toast">クリップボードにコピーしました</string>
+    <string name="action_copy">コピー</string>
+
+    <!-- Live Caption (Gemini) -->
+    <string name="live_title">リアルタイム字幕</string>
+    <string name="live_subtitle">YouTube / Weverseなどの再生音声をGeminiで即時文字起こし＆翻訳（APIキー不要）</string>
+    <string name="live_mode_internal">内部音声（YouTube・Weverse）</string>
+    <string name="live_mode_internal_desc">端末内で再生中の音声を直接取得します（Android 10+）</string>
+    <string name="live_mode_mic">マイク集音</string>
+    <string name="live_mode_mic_desc">DRM保護動画や別端末の音声にも対応します</string>
+    <string name="live_platforms_title">アプリ内プレイヤーで開く</string>
+    <string name="live_platforms_desc">動画の上にリアルタイム翻訳字幕をそのまま重ねて視聴できます。</string>
+    <string name="live_action_start">ライブ字幕を開始</string>
+    <string name="live_action_stop">停止</string>
+    <string name="live_action_save_library">ライブラリに保存</string>
+    <string name="live_action_clear">履歴クリア</string>
+    <string name="live_action_open_url">URLを開く</string>
+    <string name="live_url_placeholder">https://www.youtube.com/...</string>
+    <string name="live_waiting_audio">音声を待機中…動画を再生してください</string>
+    <string name="live_silence_tip">無音が続いています。DRM保護やアプリ側で内部音声キャプチャが制限されている場合は「マイク集音」をお試しください。</string>
+    <string name="live_permission_required">音声の取得にはマイク権限（RECORD_AUDIO）が必要です。</string>
+    <string name="live_notif_channel_name">リアルタイム字幕</string>
+    <string name="live_notif_channel_desc">他アプリ視聴中のライブ文字起こし・翻訳字幕を表示します</string>
+    <string name="live_notif_title">字幕ラボ ライブ字幕稼働中</string>
+    <string name="live_notif_waiting">再生音声を待機しています…</string>
+    <string name="live_notif_stop">停止</string>
+    <string name="live_notif_overlay_toggle">オーバーレイ</string>
+
+    <string name="live_overlay_title">他アプリの上に字幕を表示</string>
+    <string name="live_overlay_desc">Android標準の字幕のようにYouTube・Weverseなど他のアプリ上にフローティング表示します</string>
+    <string name="live_overlay_permission_btn">オーバーレイを許可</string>
+    <string name="live_overlay_granted">許可済み</string>
+    <string name="live_overlay_denied">未許可</string>
+    <string name="live_overlay_show_btn">字幕バーを表示</string>
+    <string name="live_overlay_hide_btn">字幕バーを隠す</string>
+
+    <string name="live_engine_title">AI処理エンジン</string>
+    <string name="live_engine_on_device">オンデバイスAI</string>
+    <string name="live_engine_on_device_desc">端末内音声認識＋ML Kit翻訳（オフライン・内部音声はAndroid 13+）</string>
+    <string name="live_engine_hybrid">ハイブリッド</string>
+    <string name="live_engine_hybrid_desc">Gemini音声認識＋ML Kit端末内翻訳</string>
+    <string name="live_engine_cloud">Gemini クラウド</string>
+    <string name="live_engine_cloud_desc">内部音声・多言語高精度（APIキー不要）</string>
+
+    <string name="settings_on_device_title">オンデバイスAI（ML Kit 翻訳パック）</string>
+    <string name="settings_on_device_desc">一度ダウンロードするとオフライン・通信量ゼロで高速翻訳できます。動画編集の一括翻訳エンジンも選択できます。</string>
+    <string name="settings_translation_engine_title">動画編集の翻訳エンジン</string>
+    <string name="settings_engine_cloud">Gemini（高精度クラウド）</string>
+    <string name="settings_engine_on_device">ML Kit（オンデバイス・高速）</string>
+    <string name="model_downloaded">端末に保存済み</string>
+    <string name="model_not_downloaded">未ダウンロード</string>
+    <string name="model_download">ダウンロード</string>
+    <string name="model_downloading">取得中…</string>
+    <string name="model_delete">削除</string>
+    <string name="model_refresh">状態を更新</string>
+
+    <string name="settings_speech_pack_title">端末内 音声認識パック（Android OS）</string>
+    <string name="settings_speech_pack_desc">ライブ字幕の「オンデバイスAI」では、ML Kit翻訳パックとは別にAndroid端末側の音声認識パック（例: 韓国語 ko-KR）が必要です。</string>
+    <string name="speech_pack_installed">認識可能</string>
+    <string name="speech_pack_pending">取得中（待機）</string>
+    <string name="speech_pack_downloadable">未取得</string>
+    <string name="speech_pack_unsupported">非対応</string>
+    <string name="speech_pack_unknown">確認不可（端末設定を確認）</string>
+    <string name="speech_pack_open_settings">端末の音声設定を開く</string>
+
+    <string name="cd_play_pause">再生または一時停止</string>
+    <string name="cd_rewind">5秒戻る</string>
+    <string name="cd_forward">5秒進む</string>
+    <string name="cd_delete_segment">この字幕を削除</string>
+    <string name="cd_edit_segment">この字幕を編集</string>
+    <string name="cd_open_project">プロジェクトを開く</string>
+    <string name="cd_delete_project">プロジェクトを削除</string>
+    <string name="cd_hero_banner">音声波形から字幕を生成するスタジオバナー</string>
+    <string name="cd_empty_illustration">字幕生成を待つ動画プレイヤーのイラスト</string>
+    <string name="cd_video_thumbnail">動画サムネイル</string>
+    <string name="cd_clear_search">検索をクリア</string>
+    <string name="cd_seek_slider">再生位置シークバー</string>
+    <string name="cd_toggle_subtitles">字幕オーバーレイの表示切り替え</string>
+    <string name="cd_browser_back">前のページに戻る</string>
+    <string name="cd_browser_refresh">ページを再読み込み</string>
+    <string name="cd_browser_close">ブラウザを閉じる</string>
+</resources>
